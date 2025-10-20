@@ -1,0 +1,143 @@
+/* variables */
+:root {
+  --primary-color: #9929fb;
+  --secondary-color: rgb(88, 88, 87);
+  --title--: 30px;
+}
+ul {
+  list-style-type: none;
+  border: 1px solid rgb(200, 200, 200);
+  margin: -10px;
+  padding: 15px;
+}
+#brooklyn {
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+}
+ul li {
+  display: inline-block;
+  margin-right: 20px;
+  font-size: 15px;
+  color: rgb(58, 45, 45);
+}
+.home {
+  font-weight: bold;
+  margin-left: 40px;
+}
+#home {
+  margin-left: 660px;
+}
+/* nvbar finished */
+#hero {
+  margin-top: 10px;
+  width: 100%;
+}
+#textmain {
+  margin-top: 5px;
+  width: 49%;
+  height: 400px;
+  display: inline-block;
+}
+#imagemain {
+  width: 49%;
+  height: 400px;
+  display: inline-block;
+  vertical-align: middle;
+}
+#textinside {
+  margin: 50px 30px;
+}
+#textinside > h1 {
+  font-size: 60px;
+}
+#textinside > h3 {
+  font-size: 30px;
+}
+#imagemain > img {
+  width: 80%;
+  display: inline-block;
+}
+#textinside > button {
+  padding: 10px 30px;
+  border-radius: 6px;
+  background-color: #9929fb;
+  color: white;
+}
+#PortfolioCards {
+  padding: 50px;
+  width: 50%;
+  margin: 250px auto;
+  margin-bottom: 30px;
+  font-size: var(--title--);
+  text-align: center;
+}
+#contact > button {
+  border-radius: 6px;
+  background-color: #9929fb;
+  color: white;
+}
+#PortfolioCards > p {
+  color: rgb(90, 86, 86);
+}
+#card1 {
+  width: 400px;
+  border-radius: 20px;
+  border: 1px solid lightgrey;
+  vertical-align: middle;
+  display: inline-block;
+}
+#cardtext > p {
+  color: var(--secondary-color);
+}
+#cardtext > button {
+  padding: 5px 10px;
+  border-radius: 10px;
+  background-color: transparent;
+  border-color: lightgrey;
+}
+#cardimg1 {
+  width: 100%;
+}
+#cardimg2 {
+  width: 100%;
+}
+#card2 {
+  margin-left: 20px;
+  border: 1px solid lightgrey;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 20px;
+  width: 400px;
+}
+#maincardsdiv {
+  display: inline-block;
+}
+#button2 {
+  padding: 5px 10px;
+  border-radius: 10px;
+  background-color: transparent;
+  border-color: lightgrey;
+}
+#cardtext2 > p {
+  color: var(--secondary-color);
+}
+#card3 {
+  margin-left: 20px;
+  border: 1px solid lightgrey;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 20px;
+  width: 400px;
+}
+#cardimg3 {
+  width: 100%;
+}
+#cardtext3 > p {
+  color: var(--secondary-color);
+}
+#button3 {
+  padding: 5px 10px;
+  border-radius: 10px;
+  background-color: transparent;
+  border-color: lightgrey;
+}
