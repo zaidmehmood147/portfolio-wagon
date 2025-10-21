@@ -10,9 +10,15 @@ ul {
   margin: -10px;
   padding: 15px;
 }
+#contact { 
+   color: white;
+
+}
 #brooklyn {
   color: rgb(0, 0, 0);
   font-size: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 200;
 }
 ul li {
   display: inline-block;
@@ -32,11 +38,15 @@ ul li {
   margin-top: 10px;
   width: 100%;
 }
+#zaid {
+  font-size: 50px;
+}
 #textmain {
   margin-top: 5px;
   width: 49%;
   height: 400px;
   display: inline-block;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 #imagemain {
   width: 49%;
@@ -70,6 +80,7 @@ ul li {
   margin-bottom: 30px;
   font-size: var(--title--);
   text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 #contact > button {
   border-radius: 6px;
@@ -78,8 +89,10 @@ ul li {
 }
 #PortfolioCards > p {
   color: rgb(90, 86, 86);
+
 }
 #card1 {
+  margin-left: 20px;
   width: 400px;
   border-radius: 20px;
   border: 1px solid lightgrey;
@@ -102,7 +115,7 @@ ul li {
   width: 100%;
 }
 #card2 {
-  margin-left: 20px;
+  margin-left: 50px;
   border: 1px solid lightgrey;
   display: inline-block;
   vertical-align: middle;
@@ -122,7 +135,7 @@ ul li {
   color: var(--secondary-color);
 }
 #card3 {
-  margin-left: 20px;
+  margin-left: 40px;
   border: 1px solid lightgrey;
   display: inline-block;
   vertical-align: middle;
@@ -141,3 +154,44 @@ ul li {
   background-color: transparent;
   border-color: lightgrey;
 }
+#aboutsection {
+  border: 1px solid lightgray;
+  border-radius: 40px;
+  margin: 40px auto;
+  text-align: center;
+  padding: 40px;
+  background-color: hsl(272, 100%, 91%);
+}
+#aboutsection > h2 {
+  font-size: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+#h5 {
+  font-size: 30px;
+  font-weight: 400;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--secondary-color)
+ }
+#work {
+  padding: 10px;
+  background-color: var(--primary-color);
+  border-radius: 20px;
+  color: white;
+}
+#raabta {
+  border: 1px solid lightgray;
+  margin: 30px auto;
+  border-radius: 20px;
+  background-color: hsl(272, 100%, 91%);
+}
+
+#table { 
+  margin-left: 400px;
+  margin-right: 400px;
+}
+#clean {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ 
