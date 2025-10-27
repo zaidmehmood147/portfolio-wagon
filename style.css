@@ -85,7 +85,7 @@ ul li {
 #contact > button {
   border-radius: 6px;
   background-color: #9929fb;
-  color: white;
+  color: rgb(255, 255, 255);
 }
 #PortfolioCards > p {
   color: rgb(90, 86, 86);
@@ -134,6 +134,10 @@ ul li {
 #cardtext2 > p {
   color: var(--secondary-color);
 }
+a {
+  text-decoration: none;
+  color: black;
+ }
 #card3 {
   margin-left: 40px;
   border: 1px solid lightgrey;
@@ -194,4 +198,7 @@ ul li {
   text-align: center;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
  }
+ .home:hover{
+  background-color: #9929fb;
+  }
  
